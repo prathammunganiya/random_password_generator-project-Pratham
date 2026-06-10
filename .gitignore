@@ -1,0 +1,11 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Data file (contains saved passwords, never push to GitHub)
+saved_passwords.json
+
+# OS files
+.DS_Store
+Thumbs.db
